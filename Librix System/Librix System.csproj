@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{96313186-57E1-4673-96C5-ADC93BE35EDB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Librix_System</RootNamespace>
+    <AssemblyName>Librix System</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="forms\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\home.Designer.cs">
+      <DependentUpon>home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\Mange Book.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\Mange Book.Designer.cs">
+      <DependentUpon>Mange Book.cs</DependentUpon>
+    </Compile>
+    <Compile Include="forms\reports cs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="forms\reports cs.Designer.cs">
+      <DependentUpon>reports cs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="forms\Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\home.resx">
+      <DependentUpon>home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\Mange Book.resx">
+      <DependentUpon>Mange Book.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="forms\reports cs.resx">
+      <DependentUpon>reports cs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Frame 476.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Frame 482.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Frame 4761.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Frame 4762.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Frame 4821.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Frame 4763.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\1046f31e-32e5-484f-9a2f-786978ec0991.jpg" />
+    <None Include="Resources\Group %281%292.png" />
+    <None Include="Resources\Frame %282%292.png" />
+    <None Include="Resources\Group %281%291.png" />
+    <None Include="Resources\Frame %282%291.png" />
+    <None Include="Resources\download1.png" />
+    <None Include="Resources\download.png" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 7.41.15 PM %281%291.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 7.41.15 PM %281%29.jpeg" />
+    <None Include="Resources\material-symbols_logout-rounded %281%29.png" />
+    <None Include="Resources\mingcute_book-5-fill.png" />
+    <None Include="Resources\material-symbols_home-rounded %281%29.png" />
+    <None Include="Resources\material-symbols_home-rounded.png" />
+    <None Include="Resources\mdi_report-pie %281%29.png" />
+    <None Include="Resources\streamline-pixel_money-payments-self-payment1.png" />
+    <None Include="Resources\streamline-pixel_money-payments-self-payment.png" />
+    <None Include="Resources\material-symbols_id-card-rounded.png" />
+    <None Include="Resources\icon-park-solid_buy.png" />
+    <None Include="Resources\fluent_arrow-swap-24-filled %282%29.png" />
+    <None Include="Resources\famicons_person %282%29.png" />
+    <None Include="Resources\famicons_person %281%29.png" />
+    <None Include="Resources\si_book-fill.png" />
+    <None Include="Resources\ic_round-home %282%29.png" />
+    <None Include="Resources\ic_round-home %281%29.png" />
+    <None Include="Resources\ic_round-home3.png" />
+    <None Include="Resources\ic_round-home2.png" />
+    <None Include="Resources\ic_round-home1.png" />
+    <None Include="Resources\ic_round-home.png" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 8.23.16 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 8.23.16 PM %281%29.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 8.23.14 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 8.20.21 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 7.41.15 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 7.31.09 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 7.31.10 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 6.00.40 PM1.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 6.00.40 PM %281%29.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 6.00.40 PM.jpeg" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 4.33.48 PM %281%29.jpeg" />
+    <None Include="Resources\Icon %281%29.png" />
+    <None Include="Resources\WhatsApp Image 2026-04-22 at 4.33.48 PM.jpeg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
